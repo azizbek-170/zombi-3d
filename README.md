@@ -1,5 +1,9 @@
 # Zombi — 3D zombi otishma
 
+### ▶ [Brauzerda oʻynash](https://azizbek-170.github.io/zombi-3d/)
+
+[![Zombi oʻyinidan kadr](rasm.jpg)](https://azizbek-170.github.io/zombi-3d/)
+
 **Ishga tushirish:** PyCharm'da `main.py` ni oching va ▶ Run bosing. O'yin brauzerda ochiladi.
 Hech narsa o'rnatish shart emas, internet ham kerak emas.
 
