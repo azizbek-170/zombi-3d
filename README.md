@@ -4,6 +4,8 @@
 
 [![Zombi oʻyinidan kadr](rasm.jpg)](https://azizbek-170.github.io/zombi-3d/)
 
+**Tillar / Languages / Языки:** O'zbekcha, English, Русский. Til menyudagi tugmalar bilan tanlanadi, matnlar `web/js/tarjima.js` da.
+
 **Ishga tushirish:** PyCharm'da `main.py` ni oching va ▶ Run bosing. O'yin brauzerda ochiladi.
 Hech narsa o'rnatish shart emas, internet ham kerak emas.
 
