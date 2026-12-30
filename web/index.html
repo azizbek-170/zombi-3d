@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>Zombi</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{ "imports": { "three": "./kutubxona/three.module.js" } }</script>
+</head>
+<body>
+<canvas id="sahna"></canvas>
+<canvas id="hud"></canvas>
+
+<div id="tugmalar" hidden><button id="pauza" title="Pauza (P)">⏸</button><button id="ovoz" title="Ovoz (M)">🔊</button></div>
+<div id="telefon" hidden>
+  <div id="joystik"><i></i></div>
+  <div id="amal"><button data-a="qurol">QUROL</button><button data-a="granata">GRANATA</button><button data-a="ot">OT</button></div>
+</div>
+
+<div id="oyna">
+  <h1 id="sarlavha">ZOMBI</h1>
+  <p id="matn">Yuklanmoqda…</p>
+  <div id="tanlov" hidden><div id="kishilar"></div><div id="darajalar"></div></div>
+  <div id="dokon" hidden></div>
+  <div id="amallar"><button id="boshla" hidden>BOSHLASH</button><button id="ikkinchi" hidden>MENYU</button></div>
+</div>
+
+<script type="module" src="js/oyin.js"></script>
+<noscript>O'yin uchun JavaScript yoqilgan bo'lishi kerak.</noscript>
+</body>
+</html>

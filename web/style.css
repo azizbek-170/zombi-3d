@@ -1,0 +1,36 @@
+* { box-sizing: border-box; user-select: none; -webkit-user-select: none; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: #10131f; touch-action: none;
+             font: bold 15px "Courier New", monospace; color: #e9f0dc; }
+canvas { position: fixed; inset: 0; width: 100%; height: 100%; }
+#sahna { image-rendering: pixelated; }
+#sahna.nishon { cursor: none; }
+#hud { pointer-events: none; }
+button { font: inherit; color: #10131f; background: #a6e05a; border: 3px solid #10131f; padding: 10px 18px; cursor: pointer; }
+button:hover:not(:disabled), button:focus-visible { background: #cbf58e; outline: none; }
+button:disabled { opacity: .45; cursor: default; }
+[hidden] { display: none !important; }
+#tugmalar { position: fixed; top: 8px; right: 8px; display: flex; gap: 6px; }
+#tugmalar button { padding: 6px 10px; }
+
+#oyna { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: safe center;
+        gap: 16px; text-align: center; padding: 16px; background: #10131fd0; overflow: auto; }
+#oyna h1 { margin: 0; font-size: clamp(32px, 8vw, 60px); color: #a6e05a; text-shadow: 4px 4px 0 #7a1f2b; }
+#oyna p { margin: 0; max-width: 680px; line-height: 1.55; white-space: pre-line; }
+#tanlov { display: grid; gap: 10px; }
+#kishilar, #darajalar, #amallar { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
+#tanlov button, #dokon button, #ikkinchi { background: #343c56; color: #e9f0dc; min-width: 120px; line-height: 1.5; }
+#tanlov button:hover, #dokon button:hover:not(:disabled), #ikkinchi:hover { background: #4a5578; }
+#tanlov button.tanlangan { background: #a6e05a; color: #10131f; }
+#dokon { display: grid; grid-template-columns: repeat(3, 190px); gap: 8px; }
+#dokon button { padding: 9px 6px; }
+#dokon small { opacity: .8; font-size: 12px; }
+#dokon b { color: #ffd257; }
+
+#telefon { position: fixed; inset: auto 0 0 0; height: 190px; pointer-events: none; }
+#joystik, #amal button { pointer-events: auto; touch-action: none; }
+#joystik { position: absolute; left: 18px; bottom: 60px; width: 120px; height: 120px; border-radius: 50%; background: #ffffff22; border: 3px solid #ffffff44; }
+#joystik i { position: absolute; left: 50%; top: 50%; width: 48px; height: 48px; margin: -24px; border-radius: 50%; background: #a6e05acc; }
+#amal { position: absolute; right: 14px; bottom: 60px; display: grid; grid-template-columns: auto auto; gap: 8px; justify-items: end; }
+#amal button { padding: 12px 8px; font-size: 12px; opacity: .85; }
+#amal button[data-a=ot] { grid-column: 1 / 3; width: 100%; height: 66px; background: #e8574a; color: #fff; font-size: 20px; }
+@media (max-width: 640px) { #dokon { grid-template-columns: repeat(2, 1fr); font-size: 13px; } #dokon button { min-width: 0; } #oyna { gap: 11px; } }
