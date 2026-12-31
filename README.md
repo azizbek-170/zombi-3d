@@ -1,8 +1,10 @@
 # Zombi — 3D zombi otishma
 
-### ▶ [Brauzerda oʻynash](https://azizbek-170.github.io/zombi-3d/)
+### ▶ [Brauzerda oʻynash](https://zombi-3d.pages.dev/)
 
-[![Zombi oʻyinidan kadr](rasm.jpg)](https://azizbek-170.github.io/zombi-3d/)
+[![Zombi oʻyinidan kadr](rasm.jpg)](https://zombi-3d.pages.dev/)
+
+**Zaxira havola:** https://azizbek-170.github.io/zombi-3d/
 
 **Tillar / Languages / Языки:** O'zbekcha, English, Русский. Til menyudagi tugmalar bilan tanlanadi, matnlar `web/js/tarjima.js` da.
 
